@@ -4,7 +4,7 @@ Este es el blog de la tercera práctica de la asignatura de Modelado y Simulaci�
 1. [Graficas](#graficas)
 2. [Recorridos](#recorridos)
 3. [Rosbags](#rosbags)
-4. [Conclusions](#conclusions)
+4. [Explicaciones Parte A](#explicaciones-parte-a)
 
 # Graficas
 
@@ -22,6 +22,7 @@ Y esta la de sand:
 
 ![sand_joint_state1](https://github.com/ioana-pasca/modelado_p3/assets/92941087/024635a4-4745-4b0f-8d6c-aff87916249b)
 
+De estas gráficas se puede extraer que el comportamiento del robot en suelo normal es más predecible y estable, con velocidades de ruedas que alcanzan y mantienen valores altos de manera más uniforme. En cambio, en arena, las ruedas muestran un comportamiento más errático con fluctuaciones más irregulares, lo cual es esperado debido a la menor tracción y las propiedades cambiantes de la superficie arenosa.
 
 ## joint_state y odom
 
@@ -35,6 +36,8 @@ Y esta la de sand:
 
 ![sand_joint_state_odom](https://github.com/ioana-pasca/modelado_p3/assets/92941087/9b57e320-1f1f-4ff7-9989-642793c112b9)
 
+De estas gráficas se puede extraer que el robot presenta un comportamiento más predecible y eficiente en un suelo normal, con velocidades de ruedas y desplazamientos del odómetro más estables. En la arena, las ruedas tienen velocidades más erráticas y el desplazamiento del odómetro muestra más fluctuaciones, indicando las dificultades del robot para moverse en un terreno menos estable y más desafiante.
+
 ## sensor_imu
 
 Por último se pide una comparativa de las aceleraciones ejercidas por el robot en cada mundo, siendo de especial interés el momento en el cual choca con los cubos.
@@ -46,6 +49,8 @@ La siguiente es la gráfica en floor:
 Y esta la de sand:
 
 ![sand_imu](https://github.com/ioana-pasca/modelado_p3/assets/92941087/81083234-ec33-4dba-b8bb-25b7a2b016f6)
+
+De estas gráficas se puede extraer que el robot experimenta choques más intensos y fluctuaciones mayores en la aceleración cuando se mueve sobre el suelo normal en comparación con la arena. La arena parece amortiguar los impactos, resultando en eventos de desaceleración menos pronunciados y una recuperación más estable de la aceleración post-choque.
 
 # Recorridos
 
@@ -66,3 +71,8 @@ En los siguientes enlaces se pueden descargar los rosbags con los que se han rea
 [acelerations_floor](https://urjc-my.sharepoint.com/:f:/g/personal/ic_pasca_2021_alumnos_urjc_es/EmJSNPZRkUdJiPmIr61XU5IBD8_EHsmAWrX74X5F8DmkFA?e=U06d39)
 
 [acelerations_sand](https://urjc-my.sharepoint.com/:f:/g/personal/ic_pasca_2021_alumnos_urjc_es/EjX__AEDG8ZPiqjpd3dDYrEBpypyuGJ9o3a3ldKBWN1B6g?e=qzGs6k)
+
+# Explicaciones Parte A
+
+En el siguiente video se detalla la explicación de los pasos seguidos para el apartado A de esta práctica:
+
