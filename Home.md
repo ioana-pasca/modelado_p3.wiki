@@ -2,8 +2,8 @@ Este es el blog de la tercera práctica de la asignatura de Modelado y Simulaci�
 
 # Table of Contents
 1. [Graficas](#graficas)
-2. [Theory](#theory)
-3. [Difficulties](#difficulties)
+2. [Recorridos](#recorridos)
+3. [Rosbags](#rosbags)
 4. [Conclusions](#conclusions)
 
 # Graficas
@@ -46,3 +46,23 @@ La siguiente es la gráfica en floor:
 Y esta la de sand:
 
 ![sand_imu](https://github.com/ioana-pasca/modelado_p3/assets/92941087/81083234-ec33-4dba-b8bb-25b7a2b016f6)
+
+# Recorridos
+
+A continuación se muestra el recorrido del robot en los distintos escenarios.
+
+En el siguiente video se muestra el recorrido del robot en el escenario floor:
+
+[Screencast](https://github.com/ioana-pasca/modelado_p3/assets/92941087/a63f0e17-8716-479d-9a68-94bbb4be1d1b)
+
+En el siguiente video se muestra el recorrido del robot en el escenario sand:
+
+[Screencast from 19-05-24 21:58:21.webm](https://github.com/ioana-pasca/modelado_p3/assets/92941087/4eebbe90-2895-4fe6-a580-15c71d264da8)
+
+# Rosbags
+
+En los siguientes enlaces se pueden descargar los rosbags con los que se han realizado las gráficas:
+
+[acelerations_floor](https://urjc-my.sharepoint.com/:f:/g/personal/ic_pasca_2021_alumnos_urjc_es/EmJSNPZRkUdJiPmIr61XU5IBD8_EHsmAWrX74X5F8DmkFA?e=U06d39)
+
+[acelerations_sand](https://urjc-my.sharepoint.com/:f:/g/personal/ic_pasca_2021_alumnos_urjc_es/EjX__AEDG8ZPiqjpd3dDYrEBpypyuGJ9o3a3ldKBWN1B6g?e=qzGs6k)
