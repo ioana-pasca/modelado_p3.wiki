@@ -1,6 +1,6 @@
 Este es el blog de la tercera práctica de la asignatura de Modelado y Simulación de Robots
 
-# Table of Contents
+# Índice
 1. [Graficas](#graficas)
 2. [Recorridos](#recorridos)
 3. [Rosbags](#rosbags)
