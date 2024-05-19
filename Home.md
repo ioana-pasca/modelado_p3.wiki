@@ -76,3 +76,6 @@ En los siguientes enlaces se pueden descargar los rosbags con los que se han rea
 
 En el siguiente video se detalla la explicación de los pasos seguidos para el apartado A de esta práctica:
 
+
+https://github.com/ioana-pasca/modelado_p3/assets/92941087/4fae4180-b133-43b0-9303-066173971dbb
+
